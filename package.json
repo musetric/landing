@@ -56,10 +56,11 @@
     "react-dom": "19.3.1",
     "react-i18next": "18.0.0",
     "typescript": "npm:@typescript/typescript6@6.0.2",
-    "vite": "8.3.6",
+    "vite": "8.3.8",
     "wrangler": "4.160.1"
   },
   "overrides": {
-    "onnxruntime-web": "1.30.0"
+    "onnxruntime-web": "1.30.0",
+    "ws": "8.23.4"
   }
 }
